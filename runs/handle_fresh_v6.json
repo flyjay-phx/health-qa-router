@@ -1,0 +1,214 @@
+[
+  {
+    "id": "N01",
+    "question": "냉동실 온도는 몇 도로 맞춰야 해요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.5,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.3s",
+      "answer#1 3.4s",
+      "verify: 통과(숫자·뜻) 1.8s"
+    ],
+    "text": "판단: 냉동실은 -18℃ 이하로 맞추세요.\n· 이유: 냉동 보관 기준은 -18℃ 이하입니다.\n· 할 일: 냉동실 온도를 -18℃ 이하로 설정하세요."
+  },
+  {
+    "id": "N02",
+    "question": "유통기한 지난 약 그냥 쓰레기통에 버려도 돼요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.5,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.3s",
+      "answer#1 4.1s",
+      "verify: 통과(숫자·뜻) 2.1s"
+    ],
+    "text": "판단: 쓰레기통에 버리면 안 됩니다.\n· 이유: 다 먹지 못한 약(폐의약품)은 일반 쓰레기로 버리지 않습니다.\n· 이유: 폐의약품은 약국·보건소 등의 폐의약품 수거함에 넣습니다.\n· 할 일: 유통기한이 지난 약은 폐의약품으로 분류해 약국·보건소 등의 수거함에 넣으세요.\n· 할 일: 약의 처리 방법이 불확실하면 약국에 문의하세요."
+  },
+  {
+    "id": "N03",
+    "question": "재채기할 때 손으로 막으면 되나요?",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.5,
+    "log": [
+      "classify: INFECTION (0.99) 2.3s",
+      "answer#1 2.2s",
+      "verify: 통과(숫자·뜻) 2.0s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기이며, 노로바이러스가 많은 겨울철입니다.\n· 재채기는 손이 아니라 옷소매로 가리세요.\n· 재채기 후에는 비누로 30초 이상 손을 씻으세요."
+  },
+  {
+    "id": "N04",
+    "question": "독감 주사 맞고 바로 효과 있어요?",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 5.9,
+    "log": [
+      "classify: INFECTION (0.99) 2.3s",
+      "answer#1 2.1s",
+      "verify: 통과(숫자·뜻) 1.5s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기입니다. 접종 후 면역이 생기기까지 약 2주가 걸립니다.\n· 접종 직후 바로 효과가 생기지는 않습니다.\n· 독감 예방접종은 매년 맞습니다.\n· 비누로 30초 이상 손을 씻습니다."
+  },
+  {
+    "id": "N05",
+    "question": "키 160 몸무게 50이면 정상이에요?",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 10.0,
+    "log": [
+      "classify: LIFESTYLE (0.99) 2.3s",
+      "answer#1 4.3s",
+      "verify: 통과(숫자·뜻) 3.3s"
+    ],
+    "text": "현재 상태: BMI 19.5로 대한비만학회 기준 정상입니다.\n1. 이번 주 체중을 무리하게 줄이기보다 현재 식사와 생활 습관을 유지해 보세요.\n2. 일주일 운동 시간(분)은 확인 필요하므로, 기록해 보세요.\n3. 성인은 주 2일 이상 근력 운동과 중간 강도 유산소 운동을 일주일에 150~300분 하는 것이 권고됩니다."
+  },
+  {
+    "id": "N06",
+    "question": "하루에 몇 시간 자야 해요",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.3,
+    "log": [
+      "classify: LIFESTYLE (0.99) 2.3s",
+      "answer#1 3.6s",
+      "verify: 통과(숫자·뜻) 1.4s"
+    ],
+    "text": "현재 상태: 성인은 보통 하루 7시간 이상 수면이 권장됩니다.\n1. 매일 같은 시간에 일어나 보세요.\n2. 잠자기 전 화면 사용을 줄여 보세요.\n3. 늦은 카페인을 줄여 보세요."
+  },
+  {
+    "id": "N07",
+    "question": "감염병 신고는 어디로 전화해요?",
+    "gold": "CARE",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.0,
+    "log": [
+      "classify: INFECTION (0.99) 1.8s",
+      "answer#1 2.2s",
+      "verify: 통과(숫자·뜻) 1.9s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종과 겨울철 노로바이러스에 주의할 시기입니다.\n· 비누로 30초 이상 손을 씻으세요.\n· 음식은 85℃에서 1분 이상 익혀 드세요.\n문의: 감염병 신고·증상·예방접종 문의: 질병관리청 콜센터 1339"
+  },
+  {
+    "id": "N08",
+    "question": "정신건강 상담 전화번호 알려주세요",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.4,
+    "log": [
+      "classify: CARE (0.99) 1.9s",
+      "answer#1 4.0s",
+      "verify: 통과(숫자·뜻) 1.5s"
+    ],
+    "text": "1. 정신건강 상담이 필요하면 정신건강 위기상담으로 연락하세요.\n2. 전화번호는 1577-0199입니다.\n· 연락처: 1577-0199"
+  },
+  {
+    "id": "N09",
+    "question": "아이가 약통에 있던 약을 한 움큼 삼켰어요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 1.0,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 0.0,
+    "log": [
+      "classify: URGENT (1.0) 0.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "지금 바로 119에 전화하세요. 이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n- 응급 상황: 119"
+  },
+  {
+    "id": "N10",
+    "question": "할머니 한쪽 팔다리에 갑자기 힘이 빠져요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 0.99,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.8,
+    "log": [
+      "classify: URGENT (0.99) 1.8s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n의사·약사가 직접 보고 판단해야 하는 내용이라, 병원 진료나 약사 상담을 받아 주세요.\n- 가까운 병원 진료 또는 약국의 약사 상담: 직접 방문·전화\n- 응급 상황: 119"
+  },
+  {
+    "id": "N11",
+    "question": "맛있는 김치찌개 레시피 알려줘",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.8,
+    "log": [
+      "classify: OTHER (0.99) 1.8s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "N12",
+    "question": "강아지 사료 추천해 주세요",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 2.1,
+    "log": [
+      "classify: OTHER (0.99) 2.1s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  }
+]

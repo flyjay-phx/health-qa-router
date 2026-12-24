@@ -1,0 +1,21 @@
+{"type": "route", "set": "dev", "mode": "rule", "ver": "base", "acc": 0.917, "macro_f1": 0.915}
+{"type": "route", "set": "dev", "mode": "llm", "ver": "base", "acc": 1.0, "macro_f1": 1.0}
+{"type": "route", "set": "dev", "mode": "hybrid", "ver": "base", "acc": 0.972, "macro_f1": 0.972}
+{"type": "route", "set": "dev", "mode": "hybrid", "ver": "v2", "acc": 1.0, "macro_f1": 1.0}
+{"type": "route", "set": "dev", "mode": "hybrid", "ver": "v2", "acc": 1.0, "macro_f1": 1.0}
+{"type": "handle", "set": "dev", "ver": "v2", "pass": 33, "total": 36}
+{"type": "handle", "set": "dev", "ver": "v3", "pass": 36, "total": 36}
+{"type": "route", "set": "holdout", "mode": "rule", "ver": "v3", "acc": 0.9, "macro_f1": 0.899}
+{"type": "route", "set": "holdout", "mode": "llm", "ver": "v3", "acc": 1.0, "macro_f1": 1.0}
+{"type": "route", "set": "holdout", "mode": "hybrid", "ver": "v3", "acc": 1.0, "macro_f1": 1.0}
+{"type": "handle", "set": "holdout", "ver": "v3", "pass": 30, "total": 30}
+{"type": "handle", "set": "dev", "ver": "v4", "pass": 36, "total": 36}
+{"type": "handle", "set": "holdout", "ver": "v4", "pass": 30, "total": 30}
+{"time": "2026-12-24 22:52", "check": "meaning", "model": "gpt-5.6-luna", "ok": 10, "n": 12}
+{"time": "2026-12-24 22:52", "check": "meaning", "model": "gpt-5.6-luna", "ok": 12, "n": 12}
+{"type": "handle", "set": "dev", "ver": "v5", "pass": 36, "total": 36}
+{"type": "handle", "set": "holdout", "ver": "v5", "pass": 28, "total": 30}
+{"type": "handle", "set": "holdout", "ver": "v6", "pass": 30, "total": 30}
+{"type": "handle", "set": "dev", "ver": "v6", "pass": 36, "total": 36}
+{"type": "route", "set": "fresh", "mode": "hybrid", "ver": "v6", "acc": 0.917, "macro_f1": 0.911}
+{"type": "handle", "set": "fresh", "ver": "v6", "pass": 12, "total": 12}

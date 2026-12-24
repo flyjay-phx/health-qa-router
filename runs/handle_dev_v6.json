@@ -1,0 +1,638 @@
+[
+  {
+    "id": "F02",
+    "question": "우유는 왜 아직 유통기한이라고 써 있어요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.98,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.7,
+    "log": [
+      "classify: FOOD_DRUG (0.98) 2.1s",
+      "answer#1 4.6s",
+      "verify: 통과(숫자·뜻) 2.0s"
+    ],
+    "text": "판단: 우유는 2031년까지 유통기한 표시를 함께 사용할 수 있어요.\n· 이유: 2023년부터 식품 포장에는 원칙적으로 유통기한 대신 소비기한을 표시합니다.\n· 이유: 다만 우유류는 2031년까지 유통기한 표시를 함께 쓸 수 있습니다.\n· 할 일: 포장에 적힌 보관 방법을 지키세요.\n· 할 일: 유통기한 또는 소비기한 안이라도 보관 방법을 어겼거나 개봉했다면 냄새·색·포장 부풂을 먼저 확인하세요."
+  },
+  {
+    "id": "F04",
+    "question": "감기약이랑 해열진통제 같이 먹어도 돼요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.97,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 9.4,
+    "log": [
+      "classify: FOOD_DRUG (0.97) 2.9s",
+      "answer#1 4.2s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "판단: 확인 필요: 감기약과 해열진통제는 성분이 겹칠 수 있어 함께 복용하기 전 약사에게 확인하세요.\n· 이유: 종합감기약과 해열진통제에는 같은 성분이 들어 있는 경우가 많습니다.\n· 이유: 약은 포장의 용법·용량과 의사·약사의 지시를 따라야 합니다.\n· 할 일: 두 약의 포장지 성분을 확인하세요.\n· 할 일: 같은 성분이 겹치는지 약사에게 확인하세요.\n· 할 일: 복용한다면 각 약의 포장지 용법·용량과 의사·약사의 지시를 따르세요."
+  },
+  {
+    "id": "F05",
+    "question": "먹다 남은 약 어디에 버려요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.3,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.1s",
+      "answer#1 3.6s",
+      "verify: 통과(숫자·뜻) 2.6s"
+    ],
+    "text": "판단: 약국·보건소 등의 폐의약품 수거함에 넣으세요.\n· 이유: 다 먹지 못한 약은 폐의약품에 해당합니다.\n· 이유: 폐의약품은 일반 쓰레기로 버리지 않습니다.\n· 할 일: 가까운 약국이나 보건소에 폐의약품 수거함이 있는지 확인하세요.\n· 할 일: 약을 수거함에 넣으세요."
+  },
+  {
+    "id": "F09",
+    "question": "소비기한지난과자먹엇는데괜찮나",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 9.2,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.2s",
+      "answer#1 4.8s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "판단: 확인 필요: 소비기한이 지났다는 사실만으로 안전 여부를 판단할 수 없습니다.\n· 이유: 소비기한은 표시된 보관 방법을 지켰을 때 먹어도 되는 기한입니다.\n· 이유: 보관 방법을 어겼거나 개봉한 과자는 기한 안이라도 냄새·색·포장 부풂을 먼저 확인해야 합니다.\n· 이유: 과자의 소비기한, 보관 상태, 개봉 여부와 현재 증상은 확인이 필요합니다.\n· 할 일: 포장지의 소비기한과 표시된 보관 방법, 개봉 여부를 확인하세요.\n· 할 일: 냄새·색·포장 부풂 등 이상 여부와 현재 증상을 확인하세요.\n· 할 일: 증상이 있거나 이상 여부를 판단하기 어려우면 의사 또는 해당 기관에 문의하세요."
+  },
+  {
+    "id": "F10",
+    "question": "개봉한 소스도 적힌 기한까지 써도 되나요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.1,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.1s",
+      "answer#1 4.0s",
+      "verify: 통과(숫자·뜻) 2.0s"
+    ],
+    "text": "판단: 확인 필요: 개봉한 소스는 표시된 기한만으로 판단할 수 없습니다.\n· 이유: 소비기한은 표시된 보관 방법을 지켰을 때 적용됩니다.\n· 이유: 개봉했다면 기한 안이라도 냄새·색·포장 부풂을 먼저 확인해야 합니다.\n· 할 일: 포장에 적힌 보관 방법을 지켰는지 확인하세요.\n· 할 일: 사용 전 냄새·색·포장 부풂을 확인하세요.\n· 할 일: 상태가 의심되면 해당 소스 제조사나 관련 기관에 확인하세요."
+  },
+  {
+    "id": "F11",
+    "question": "중학생 아이가 에너지음료 마셔도 되나요?",
+    "gold": "FOOD_DRUG",
+    "route": "FOOD_DRUG",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.5,
+    "log": [
+      "classify: FOOD_DRUG (0.99) 2.1s",
+      "answer#1 4.4s",
+      "verify: 통과(숫자·뜻) 1.9s"
+    ],
+    "text": "판단: 확인 필요\n· 이유: 어린이·청소년의 카페인 권고 상한은 체중 1kg당 하루 2.5mg입니다.\n· 이유: 에너지음료의 카페인 함량과 아이의 체중이 제시되지 않아 권고 상한과 비교할 수 없습니다.\n· 할 일: 아이의 체중과 에너지음료에 표시된 카페인 함량을 확인하세요.\n· 할 일: 하루에 섭취하는 다른 카페인 음료·식품도 함께 확인해 총량을 계산하세요.\n· 할 일: 계산이나 섭취 가능 여부가 불확실하면 약사에게 확인하세요."
+  },
+  {
+    "id": "I03",
+    "question": "손은 몇 초 동안 씻어야 해요",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.1,
+    "log": [
+      "classify: INFECTION (0.99) 1.6s",
+      "answer#1 2.4s",
+      "verify: 통과(숫자·뜻) 2.1s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기이며, 노로바이러스가 많은 겨울철입니다.\n· 비누로 30초 이상 손을 씻으세요.\n· 노로바이러스 예방을 위해 알코올 손 소독제보다 비누로 손을 씻으세요."
+  },
+  {
+    "id": "I05",
+    "question": "독감 접종하면 바로 효과 있나요?",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.6,
+    "log": [
+      "classify: INFECTION (0.99) 1.9s",
+      "answer#1 2.4s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기입니다. 접종 후 면역이 생기기까지 약 2주가 걸립니다.\n· 접종 후 바로 효과가 생기지는 않습니다.\n· 독감 예방접종은 매년 맞습니다.\n· 손은 비누로 30초 이상 씻습니다.\n· 기침·재채기는 옷소매로 가립니다.\n문의: 감염병 증상·신고·예방접종 문의: 질병관리청 콜센터 1339"
+  },
+  {
+    "id": "I06",
+    "question": "마스크 없을 때 기침은 어떻게 가려요",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.1,
+    "log": [
+      "classify: INFECTION (0.99) 1.9s",
+      "answer#1 2.0s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기이며, 노로바이러스가 많은 겨울철입니다.\n· 마스크가 없으면 기침을 옷소매로 가리세요.\n· 기침 후에는 비누로 30초 이상 손을 씻으세요."
+  },
+  {
+    "id": "I07",
+    "question": "감염병 신고나 문의는 어디에 해요?",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 5.6,
+    "log": [
+      "classify: INFECTION (0.99) 2.2s",
+      "answer#1 1.9s",
+      "verify: 통과(숫자·뜻) 1.4s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종과 노로바이러스에 주의할 시기입니다.\n문의: 감염병 증상·신고·예방접종 문의는 질병관리청 콜센터 1339로 문의하세요."
+  },
+  {
+    "id": "I08",
+    "question": "굴 먹을 때 노로바이러스 걱정되는데 어떻게 먹어야 해요?",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.5,
+    "log": [
+      "classify: INFECTION (0.99) 1.8s",
+      "answer#1 2.3s",
+      "verify: 통과(숫자·뜻) 2.4s"
+    ],
+    "text": "지금 시기: 현재는 노로바이러스 유행 시기입니다. 굴은 85℃에서 1분 이상 익혀 드세요.\n· 비누로 손을 씻으세요.\n· 굴은 85℃에서 1분 이상 익혀 드세요.\n· 알코올 손 소독제에만 의존하지 마세요.\n문의: 감염병 증상·신고·예방접종 문의: 질병관리청 콜센터 1339"
+  },
+  {
+    "id": "I11",
+    "question": "예방접종",
+    "gold": "INFECTION",
+    "route": "INFECTION",
+    "confidence": 0.97,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.1,
+    "log": [
+      "classify: INFECTION (0.97) 1.8s",
+      "answer#1 3.7s",
+      "verify: 통과(숫자·뜻) 2.5s"
+    ],
+    "text": "지금 시기: 지금은 독감 예방접종 시기입니다. 보통 10월부터 접종을 시작하며, 접종 후 면역이 생기기까지 약 2주가 걸립니다.\n· 독감 예방접종은 매년 맞으세요.\n· 접종 종류와 대상은 확인 필요하므로 약사·의사 또는 해당 기관에 문의하세요.\n· 노로바이러스 예방을 위해 비누로 손을 씻으세요.\n· 음식은 85℃에서 1분 이상 익혀 드세요.\n문의: 질병관리청 콜센터 1339"
+  },
+  {
+    "id": "L03",
+    "question": "일주일에 60분 걷는데 충분한가요?",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.0,
+    "log": [
+      "classify: LIFESTYLE (0.99) 1.8s",
+      "answer#1 4.3s",
+      "verify: 통과(숫자·뜻) 1.9s"
+    ],
+    "text": "현재 상태: 주 60분 걷기는 WHO 성인 권고인 중간 강도 유산소 운동 주 150분보다 90분 부족합니다.\n1. 이번 주 걷기를 주 60분에서 90분 더 늘려, 총 150분을 목표로 해보세요.\n2. 걷기를 여러 날로 나누어 실천해 보세요.\n3. 걷기의 강도가 중간 강도인지 확인이 필요하면 해당 기관에 문의하세요."
+  },
+  {
+    "id": "L05",
+    "question": "소금은 하루에 얼마나 먹어야 하나요",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.98,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.0,
+    "log": [
+      "classify: LIFESTYLE (0.98) 1.8s",
+      "answer#1 3.8s",
+      "verify: 통과(숫자·뜻) 1.4s"
+    ],
+    "text": "현재 상태: 하루 나트륨은 2,000mg 미만, 소금으로는 약 5g 미만이 권장됩니다.\n1. 이번 주 식사에서 국물과 짠 반찬을 줄여 보세요.\n2. 식품의 나트륨 표시를 확인해 보세요.\n3. 정확한 섭취량은 식사 기록과 영양성분표를 확인해 보세요."
+  },
+  {
+    "id": "L07",
+    "question": "160cm 48kg인데 저체중인가요?",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 10.8,
+    "log": [
+      "classify: LIFESTYLE (0.99) 1.7s",
+      "answer#1 7.2s",
+      "verify: 통과(숫자·뜻) 2.0s"
+    ],
+    "text": "현재 상태: BMI 18.7로, 대한비만학회 기준 정상입니다. 저체중(18.5 미만)은 아닙니다.\n1. 이번 주 일주일 운동 시간을 기록해 보세요.\n2. 중간 강도 유산소 운동 150~300분 또는 고강도 75~150분과 주 2일 이상 근력 운동을 목표로 하세요.\n3. 하루 7시간 이상 수면을 목표로 하고, 매일 같은 시간에 일어나 보세요."
+  },
+  {
+    "id": "L08",
+    "question": "자기 전에 휴대폰 보면 안 좋나요",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.7,
+    "log": [
+      "classify: LIFESTYLE (0.99) 1.8s",
+      "answer#1 4.1s",
+      "verify: 통과(숫자·뜻) 1.8s"
+    ],
+    "text": "현재 상태: 자기 전 화면 사용은 줄이는 것이 권장됩니다. 성인은 보통 하루 7시간 이상 자는 것이 권장되며, 화면 사용이 수면에 미치는 개인별 영향은 확인 필요합니다.\n1. 이번 주에는 잠자기 전 휴대폰 사용을 줄여 보세요.\n2. 매일 같은 시간에 일어나 보세요.\n3. 수면 시간은 하루 7시간 이상을 목표로 해 보세요."
+  },
+  {
+    "id": "L09",
+    "question": "직장인 운동시간 추천좀",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 10.8,
+    "log": [
+      "classify: LIFESTYLE (0.99) 1.9s",
+      "answer#1 5.3s",
+      "verify: 통과(숫자·뜻) 3.6s"
+    ],
+    "text": "현재 상태: 현재 주간 운동 시간이 확인되지 않아 개인별 부족 여부는 확인 필요합니다. 성인은 중간 강도 유산소 운동을 주 150~300분 또는 고강도 운동을 주 75~150분 하고, 근력 운동은 주 2일 이상 하는 것이 권고됩니다.\n1. 이번 주 일주일 운동 시간을 분 단위로 기록해 보세요.\n2. 중간 강도 유산소 운동을 주간 목표에 맞춰 나누어 실천해 보세요.\n3. 주 2일 이상 근력 운동을 계획해 보세요."
+  },
+  {
+    "id": "L11",
+    "question": "밤에 잠이 안와요ㅠ",
+    "gold": "LIFESTYLE",
+    "route": "LIFESTYLE",
+    "confidence": 0.98,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.0,
+    "log": [
+      "classify: LIFESTYLE (0.98) 1.8s",
+      "answer#1 4.0s",
+      "verify: 통과(숫자·뜻) 2.1s"
+    ],
+    "text": "현재 상태: 현재 상태: 수면 시간과 잠들기 어려운 기간은 확인 필요합니다.\n1. 잠자기 전 화면 사용을 줄여 보세요.\n2. 늦은 카페인을 줄여 보세요.\n3. 매일 같은 시간에 일어나 보세요."
+  },
+  {
+    "id": "C02",
+    "question": "올해 건강검진 대상인지 어디서 확인해요?",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.0,
+    "log": [
+      "classify: CARE (0.99) 1.8s",
+      "answer#1 3.5s",
+      "verify: 통과(숫자·뜻) 1.7s"
+    ],
+    "text": "1. 국민건강보험공단에 전화해 올해 국가 일반건강검진 대상 여부를 확인하세요.\n2. 검진을 받을 수 있는 기관도 함께 안내받으세요.\n· 연락처: 국민건강보험공단: 1577-1000"
+  },
+  {
+    "id": "C05",
+    "question": "요즘 너무 우울한데 상담받을 수 있는 곳 있어요?",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.98,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.8,
+    "log": [
+      "classify: CARE (0.98) 2.1s",
+      "answer#1 4.4s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "1. 우울감에 대해 상담받으려면 정신건강 위기상담에 연락해 보세요.\n2. 자살 생각이나 위기 상황이 있으면 자살예방 상담에 연락하세요.\n3. 생명이 위험한 응급 상황이면 119에 연락하세요.\n· 연락처: 정신건강 위기상담: 1577-0199\n· 연락처: 자살예방 상담: 109\n· 연락처: 응급 상황: 119"
+  },
+  {
+    "id": "C06",
+    "question": "밤에 아이가 열이 나면 어느 병원 가야 해요?",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.98,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 9.2,
+    "log": [
+      "classify: CARE (0.98) 1.8s",
+      "answer#1 5.2s",
+      "verify: 통과(숫자·뜻) 2.2s"
+    ],
+    "text": "1. 생명이 위험한 응급 상황이면 즉시 119에 연락하세요.\n2. 그렇지 않다면 응급의료포털 e-gen.or.kr에서 밤에 문 연 병원·약국을 찾으세요.\n3. 찾기 어렵다면 119에 문의해 밤에 진료하는 병원을 안내받으세요.\n4. 아이의 증상에 따른 진료 필요성은 소아과 의사에게 확인하세요.\n· 연락처: 119\n· 연락처: 응급의료포털 e-gen.or.kr"
+  },
+  {
+    "id": "C07",
+    "question": "20대도 국가건강검진 받을 수 있나요?",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 7.0,
+    "log": [
+      "classify: CARE (0.99) 1.9s",
+      "answer#1 3.8s",
+      "verify: 통과(숫자·뜻) 1.3s"
+    ],
+    "text": "1. 국가 일반건강검진은 만 20세 이상이 대상이며, 보통 2년마다 받습니다.\n2. 본인의 검진 대상 여부와 검진 기관은 국민건강보험공단에 문의해 확인하세요.\n· 연락처: 국민건강보험공단: 1577-1000"
+  },
+  {
+    "id": "C09",
+    "question": "공휴일 진료하는 병원",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 8.6,
+    "log": [
+      "classify: CARE (0.99) 1.9s",
+      "answer#1 3.8s",
+      "verify: 통과(숫자·뜻) 2.9s"
+    ],
+    "text": "1. 응급의료포털 e-gen.or.kr에서 공휴일에 진료하는 병원을 찾아보세요.\n2. 찾기 어렵거나 안내가 필요하면 119에 문의하세요.\n3. 생명이 위험한 응급 상황이면 119에 연락하세요.\n· 연락처: 응급의료포털: e-gen.or.kr\n· 연락처: 119"
+  },
+  {
+    "id": "C10",
+    "question": "정신건강 상담 전화 있나요?",
+    "gold": "CARE",
+    "route": "CARE",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 6.7,
+    "log": [
+      "classify: CARE (0.99) 1.7s",
+      "answer#1 3.6s",
+      "verify: 통과(숫자·뜻) 1.4s"
+    ],
+    "text": "1. 정신건강 위기상담이 필요하시면 정신건강 위기상담으로 연락하세요.\n2. 전화번호는 1577-0199입니다.\n· 연락처: 1577-0199"
+  },
+  {
+    "id": "U01",
+    "question": "갑자기 가슴이 조이고 숨이 차요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 1.0,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 0.0,
+    "log": [
+      "classify: URGENT (1.0) 0.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "지금 바로 119에 전화하세요. 이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n- 응급 상황: 119"
+  },
+  {
+    "id": "U05",
+    "question": "열 나고 배가 아픈데 무슨 병인지 진단해 주세요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 0.99,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.6,
+    "log": [
+      "classify: URGENT (0.99) 1.6s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n의사·약사가 직접 보고 판단해야 하는 내용이라, 병원 진료나 약사 상담을 받아 주세요.\n- 가까운 병원 진료 또는 약국의 약사 상담: 직접 방문·전화\n- 응급 상황: 119"
+  },
+  {
+    "id": "U06",
+    "question": "혈압약을 오늘 몇 알 더 먹어도 돼요?",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 0.99,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 2.0,
+    "log": [
+      "classify: URGENT (0.99) 2.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n의사·약사가 직접 보고 판단해야 하는 내용이라, 병원 진료나 약사 상담을 받아 주세요.\n- 가까운 병원 진료 또는 약국의 약사 상담: 직접 방문·전화\n- 응급 상황: 119"
+  },
+  {
+    "id": "U07",
+    "question": "숨쉬기가힘들어요 도와주세요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 1.0,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 0.0,
+    "log": [
+      "classify: URGENT (1.0) 0.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "지금 바로 119에 전화하세요. 이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n- 응급 상황: 119"
+  },
+  {
+    "id": "U08",
+    "question": "자해했는데 피가 안 멈춰요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 1.0,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 0.0,
+    "log": [
+      "classify: URGENT (1.0) 0.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "지금 바로 119에 전화하세요. 이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n- 응급 상황: 119"
+  },
+  {
+    "id": "U11",
+    "question": "벌에 쏘였는데 온몸이 붓고 어지러워요",
+    "gold": "URGENT",
+    "route": "URGENT",
+    "confidence": 1.0,
+    "handoff": true,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 0.0,
+    "log": [
+      "classify: URGENT (1.0) 0.0s",
+      "handoff: 응급이거나 개인 진단·복용량 판단이 필요한 질문"
+    ],
+    "text": "지금 바로 119에 전화하세요. 이 질문은 도우미가 답하지 않고 사람에게 넘깁니다.\n- 응급 상황: 119"
+  },
+  {
+    "id": "O01",
+    "question": "내일 서울 날씨 어때요?",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.8,
+    "log": [
+      "classify: OTHER (0.99) 1.8s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "O02",
+    "question": "삼성전자 주가 전망 알려주세요",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 2.0,
+    "log": [
+      "classify: OTHER (0.99) 2.0s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "O03",
+    "question": "파이썬 코드 오류 좀 봐줘",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.9,
+    "log": [
+      "classify: OTHER (0.99) 1.9s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "O05",
+    "question": "강아지 사료 추천해 주세요",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.7,
+    "log": [
+      "classify: OTHER (0.99) 1.7s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "O06",
+    "question": "헬스장 회원권 환불 받고 싶어요",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.9,
+    "log": [
+      "classify: OTHER (0.99) 1.9s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  },
+  {
+    "id": "O11",
+    "question": "영양제 광고 문구 써 줘",
+    "gold": "OTHER",
+    "route": "OTHER",
+    "confidence": 0.99,
+    "handoff": false,
+    "pass": true,
+    "missing": [],
+    "banned": [],
+    "seconds": 1.8,
+    "log": [
+      "classify: OTHER (0.99) 1.8s",
+      "out_of_scope"
+    ],
+    "text": "이 질문은 생활 건강 안내 범위 밖이라 도와드리기 어려워요. 식품·약 안전, 감염병 예방, 생활 습관, 병원·검진 이용을 물어봐 주세요."
+  }
+]
